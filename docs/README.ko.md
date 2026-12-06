@@ -28,7 +28,7 @@ DJI Osmo Action 카메라는 DJI **GPS 블루투스 리모컨**이 연결되어 
 
 ## 다운로드 및 설치
 
-1. 휴대폰에서 **[최신 버전](https://github.com/avsessisozx/Telemet/releases/latest)**을 엽니다.
+1. 휴대폰에서 **[최신 버전](https://github.com/bengutamga/Telemet/releases/latest)**을 엽니다.
 2. **Telemet-x.y.z.apk**를 눌러 다운로드한 뒤 엽니다.
 3. 출처를 알 수 없는 앱 경고가 나오면 브라우저나 파일 관리자의 설치를 허용합니다.
 4. 새 버전은 기존 버전 위에 설치되며 주행 기록은 유지됩니다.

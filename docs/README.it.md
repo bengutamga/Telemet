@@ -28,7 +28,7 @@ Le fotocamere DJI Osmo Action registrano velocità, percorso e altitudine nel vi
 
 ## Download e installazione
 
-1. Sul telefono apri l'**[ultima versione](https://github.com/avsessisozx/Telemet/releases/latest)**.
+1. Sul telefono apri l'**[ultima versione](https://github.com/bengutamga/Telemet/releases/latest)**.
 2. Tocca **Telemet-x.y.z.apk** per scaricarlo e aprilo.
 3. Se Android avvisa di origini sconosciute, consenti l'installazione dal browser o dal file manager.
 4. Le nuove versioni si installano sopra la precedente e mantengono i tuoi giri.

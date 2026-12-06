@@ -28,7 +28,7 @@ Les caméras DJI Osmo Action n'enregistrent la vitesse, le tracé et l'altitude 
 
 ## Téléchargement et installation
 
-1. Sur le téléphone, ouvrez la **[dernière version](https://github.com/avsessisozx/Telemet/releases/latest)**.
+1. Sur le téléphone, ouvrez la **[dernière version](https://github.com/bengutamga/Telemet/releases/latest)**.
 2. Touchez **Telemet-x.y.z.apk** pour le télécharger, puis ouvrez-le.
 3. Si Android signale une source inconnue, autorisez l'installation depuis le navigateur ou le gestionnaire de fichiers.
 4. Les nouvelles versions s'installent par-dessus l'ancienne et conservent vos trajets.

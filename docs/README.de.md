@@ -28,7 +28,7 @@ DJI Osmo Action Kameras speichern Geschwindigkeit, Route und Höhe nur dann im V
 
 ## Download und Installation
 
-1. Öffne auf dem Handy die **[neueste Version](https://github.com/avsessisozx/Telemet/releases/latest)**.
+1. Öffne auf dem Handy die **[neueste Version](https://github.com/bengutamga/Telemet/releases/latest)**.
 2. Tippe auf **Telemet-x.y.z.apk**, lade sie herunter und öffne sie.
 3. Warnt Android vor unbekannten Quellen, erlaube die Installation über den Browser oder Dateimanager.
 4. Neue Versionen werden über die alte installiert; deine Fahrten bleiben erhalten.

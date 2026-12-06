@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/avsessisozx/Telemet/releases/latest"><img src="https://img.shields.io/github/v/release/avsessisozx/Telemet?label=download&color=FF7A1A" alt="Latest release"></a>
+  <a href="https://github.com/bengutamga/Telemet/releases/latest"><img src="https://img.shields.io/github/v/release/bengutamga/Telemet?label=download&color=FF7A1A" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Android-10%2B-3DDC84?logo=android&logoColor=white" alt="Android 10+">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/avsessisozx/Telemet" alt="MIT license"></a>
-  <img src="https://img.shields.io/github/downloads/avsessisozx/Telemet/total?color=555" alt="Downloads">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/bengutamga/Telemet" alt="MIT license"></a>
+  <img src="https://img.shields.io/github/downloads/bengutamga/Telemet/total?color=555" alt="Downloads">
 </p>
 
 <p align="center"><img src="docs/social-preview.png" width="640" alt="Telemet: GPS telemetry for DJI Osmo Action"></p>
@@ -72,7 +72,7 @@ Phone: Android 10 or newer with Bluetooth LE and GPS.
 
 ## Download and install
 
-1. On your phone, open the **[latest release](https://github.com/avsessisozx/Telemet/releases/latest)**.
+1. On your phone, open the **[latest release](https://github.com/bengutamga/Telemet/releases/latest)**.
 2. Tap **Telemet-x.y.z.apk** to download it, then open it.
 3. If Android warns about unknown sources, allow installs from your browser or file manager.
 4. New versions install over the old one; your rides are kept.
@@ -124,7 +124,7 @@ Heart rate, cadence, power and torque need external sensors and are not supporte
 
 ## Troubleshooting
 
-Everything is written to the **Log** section at the bottom of the app. If something goes wrong, tap **Share** and attach the log to a [GitHub issue](https://github.com/avsessisozx/Telemet/issues).
+Everything is written to the **Log** section at the bottom of the app. If something goes wrong, tap **Share** and attach the log to a [GitHub issue](https://github.com/bengutamga/Telemet/issues).
 
 | Problem | What to try |
 |---|---|

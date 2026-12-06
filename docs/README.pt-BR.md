@@ -28,7 +28,7 @@ As câmeras DJI Osmo Action só gravam velocidade, rota e altitude no vídeo qua
 
 ## Download e instalação
 
-1. No celular, abra a **[versão mais recente](https://github.com/avsessisozx/Telemet/releases/latest)**.
+1. No celular, abra a **[versão mais recente](https://github.com/bengutamga/Telemet/releases/latest)**.
 2. Toque em **Telemet-x.y.z.apk** para baixar e abra o arquivo.
 3. Se o Android avisar sobre fontes desconhecidas, permita a instalação pelo navegador ou gerenciador de arquivos.
 4. Novas versões são instaladas por cima da antiga e mantêm seus passeios.

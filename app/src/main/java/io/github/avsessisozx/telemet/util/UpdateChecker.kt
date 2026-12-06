@@ -9,10 +9,10 @@ import java.net.URL
 /** GitHub'daki en son sürümü kontrol eder. Yalnızca kullanıcı istediğinde çalışır; arka planda internete çıkılmaz. */
 object UpdateChecker {
 
-    const val RELEASES_URL = "https://github.com/avsessisozx/Telemet/releases/latest"
-    const val PROJECT_URL = "https://github.com/avsessisozx/Telemet"
-    const val ISSUES_URL = "https://github.com/avsessisozx/Telemet/issues/new"
-    private const val API_URL = "https://api.github.com/repos/avsessisozx/Telemet/releases/latest"
+    const val RELEASES_URL = "https://github.com/bengutamga/Telemet/releases/latest"
+    const val PROJECT_URL = "https://github.com/bengutamga/Telemet"
+    const val ISSUES_URL = "https://github.com/bengutamga/Telemet/issues/new"
+    private const val API_URL = "https://api.github.com/repos/bengutamga/Telemet/releases/latest"
 
     sealed class Result {
         data class UpToDate(val latest: String) : Result()

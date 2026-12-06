@@ -28,7 +28,7 @@ DJI Osmo Action 相机只有在连接 DJI **GPS 蓝牙遥控器**时，才会把
 
 ## 下载与安装
 
-1. 在手机上打开 **[最新版本](https://github.com/avsessisozx/Telemet/releases/latest)**。
+1. 在手机上打开 **[最新版本](https://github.com/bengutamga/Telemet/releases/latest)**。
 2. 点击 **Telemet-x.y.z.apk** 下载并打开。
 3. 如果安卓提示未知来源，请允许浏览器或文件管理器安装应用。
 4. 新版本可直接覆盖安装，骑行记录会保留。
