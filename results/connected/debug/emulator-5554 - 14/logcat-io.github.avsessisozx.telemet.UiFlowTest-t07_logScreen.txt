@@ -1,0 +1,35 @@
+12-12 13:19:34.280  5311  5360 I TestRunner: started: t07_logScreen(io.github.avsessisozx.telemet.UiFlowTest)
+12-12 13:19:34.294   523   902 W InputManager-JNI: Input channel object '3289f7b io.github.avsessisozx.telemet/io.github.avsessisozx.telemet.ui.OnboardingActivity (client)' was disposed without first being removed with the input manager!
+12-12 13:19:34.382   523  2252 I ActivityManager: Broadcasting: Intent { act=android.intent.action.CLOSE_SYSTEM_DIALOGS flg=0x400000 }
+12-12 13:19:34.386   834   834 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-12 13:19:34.387   523   543 I ActivityManager: Broadcast completed: result=0
+12-12 13:19:34.401   834   876 D SplashScreenView: Build android.window.SplashScreenView{fa285b1 V.E...... ......ID 0,0-0,0}
+12-12 13:19:34.401   834   876 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 13:19:34.401   834   876 D SplashScreenView: Branding: view: android.view.View{4d50a96 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 13:19:34.431   401   401 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 13:19:34.432  5311  5311 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.LogActivity@f74ba7f in: PRE_ON_CREATE
+12-12 13:19:34.453  5311  5311 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.LogActivity@f74ba7f in: CREATED
+12-12 13:19:34.454  5311  5311 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.LogActivity@f74ba7f in: STARTED
+12-12 13:19:34.454  5311  5311 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.LogActivity@f74ba7f in: RESUMED
+12-12 13:19:34.613  1088  2092 D EGL_emulation: app_time_stats: avg=85.35ms min=15.13ms max=211.59ms count=13
+12-12 13:19:34.753   523   543 W ziparchive: Unable to open '/data/app/~~S9GGOIGOlQfcFwtpE-qA0w==/io.github.avsessisozx.telemet-EHboacESMuBqfCMsQVS6dw==/base.dm': No such file or directory
+12-12 13:19:34.754   523   543 I ActivityTaskManager: Displayed io.github.avsessisozx.telemet/.ui.LogActivity for user 0: +360ms
+12-12 13:19:34.787   834   875 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@6d76270
+12-12 13:19:34.790   523  2250 W InputManager-JNI: Input channel object '8ba01e6 Splash Screen io.github.avsessisozx.telemet (client)' was disposed without first being removed with the input manager!
+12-12 13:19:34.793  1749  2595 I PBSessionCacheImpl: Deleted sessionId[7693980429308116] from persistence.
+12-12 13:19:34.795   523  1217 I ImeTracker: io.github.avsessisozx.telemet:616ecbbe: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 13:19:34.796   523  1217 I ImeTracker: io.github.avsessisozx.telemet:616ecbbe: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 13:19:34.797  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 13:19:34.798  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 13:19:34.798  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.telemet fieldId=0 fieldName=null extras=null}, false)
+12-12 13:19:34.798  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 13:19:34.798  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 13:19:34.802  1088  1145 I ImeTracker: com.google.android.apps.nexuslauncher:fda8b660: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 13:19:34.802   523  2252 I ImeTracker: com.google.android.apps.nexuslauncher:fda8b660: onCancelled at PHASE_SERVER_CLIENT_FOCUSED
+12-12 13:19:34.803  1088  2420 D OneSearchSuggestProvider: Shut down the binder channel
+12-12 13:19:34.804  1088  1406 I IPCThreadState: oneway function results for code 2 on binder at 0x7677f76fb1f0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-12 13:19:34.808  1749  2528 W SearchServiceCore: Abort, client detached.
+12-12 13:19:35.607  5311  5311 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getTag() is "log_text"
+12-12 13:19:36.116  5311  5475 D EGL_emulation: app_time_stats: avg=337.49ms min=11.44ms max=1224.95ms count=4
+12-12 13:19:36.500  1641  5726 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 13:19:36.504  5311  5360 I TestRunner: finished: t07_logScreen(io.github.avsessisozx.telemet.UiFlowTest)

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="io.github.avsessisozx.telemet.UiFlowTest" tests="13" failures="0" errors="0" skipped="0" time="196.455" timestamp="2026-12-12T13:20:57" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 14" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="t01_firstLaunchSkipEverything" classname="io.github.avsessisozx.telemet.UiFlowTest" time="15.56" />
+  <testcase name="t02_permissionsGrantedNoOnboardingAgain" classname="io.github.avsessisozx.telemet.UiFlowTest" time="4.77" />
+  <testcase name="t03_ridesListAndDetail" classname="io.github.avsessisozx.telemet.UiFlowTest" time="20.961" />
+  <testcase name="t04_settingsAndUnits" classname="io.github.avsessisozx.telemet.UiFlowTest" time="6.594" />
+  <testcase name="t05_clearDataWithBackupAndRestore" classname="io.github.avsessisozx.telemet.UiFlowTest" time="19.886" />
+  <testcase name="t06_languages" classname="io.github.avsessisozx.telemet.UiFlowTest" time="38.61" />
+  <testcase name="t07_logScreen" classname="io.github.avsessisozx.telemet.UiFlowTest" time="2.205" />
+  <testcase name="t08_upgradeWithPermissionsSkipsWizard" classname="io.github.avsessisozx.telemet.UiFlowTest" time="2.312" />
+  <testcase name="t09_freshInstallShowsWizard" classname="io.github.avsessisozx.telemet.UiFlowTest" time="2.228" />
+  <testcase name="t10_overlayFrameAndEncoder" classname="io.github.avsessisozx.telemet.UiFlowTest" time="1.651" />
+  <testcase name="t11_videoMatch" classname="io.github.avsessisozx.telemet.UiFlowTest" time="16.596" />
+  <testcase name="t12_newSettings" classname="io.github.avsessisozx.telemet.UiFlowTest" time="5.453" />
+  <testcase name="t13_gpsIssueWarning" classname="io.github.avsessisozx.telemet.UiFlowTest" time="42.395" />
+</testsuite>

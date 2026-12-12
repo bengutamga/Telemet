@@ -1,0 +1,67 @@
+12-12 13:19:37.409  5311  5360 I TestRunner: started: t08_upgradeWithPermissionsSkipsWizard(io.github.avsessisozx.telemet.UiFlowTest)
+12-12 13:19:37.428  5311  5360 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-12 13:19:37.517  5311  5360 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-12 13:19:37.527  5311  5360 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-12 13:19:37.549  5311  5360 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-12 13:19:37.559  5311  5360 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-12 13:19:37.567  5311  5360 W UiAutomation: UiAutomation.grantRuntimePermission() is more robust and should be used instead of 'pm grant'
+12-12 13:19:37.589   523   914 I ActivityManager: Broadcasting: Intent { act=android.intent.action.CLOSE_SYSTEM_DIALOGS flg=0x400000 }
+12-12 13:19:37.590   834   834 I vol.VolumeDialogImpl: mDialog.dismiss() reason: volume_controller from: com.android.systemui.volume.VolumeDialogImpl$7.onDismissRequested:3
+12-12 13:19:37.591   523   543 I ActivityManager: Broadcast completed: result=0
+12-12 13:19:37.596   834   876 D SplashScreenView: Build android.window.SplashScreenView{5c4aeda V.E...... ......ID 0,0-0,0}
+12-12 13:19:37.596   834   876 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-12 13:19:37.596   834   876 D SplashScreenView: Branding: view: android.view.View{8a10f0b G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-12 13:19:37.630   401   401 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+12-12 13:19:37.635  5311  5311 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@8da8070 in: PRE_ON_CREATE
+12-12 13:19:37.750  1088  2092 D EGL_emulation: app_time_stats: avg=98.87ms min=18.63ms max=370.79ms count=11
+12-12 13:19:37.857  5311  5311 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-12 13:19:37.951  5311  5311 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@8da8070 in: CREATED
+12-12 13:19:37.954   972  7214 D android.hardware.gnss-service.ranchu: GnssHwConn:workerThread:70
+12-12 13:19:37.955  5311  5311 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@8da8070 in: STARTED
+12-12 13:19:37.956  5311  5311 D LifecycleMonitor: Lifecycle status change: io.github.avsessisozx.telemet.ui.MainActivity@8da8070 in: RESUMED
+12-12 13:19:37.974   834   897 D EGL_emulation: app_time_stats: avg=3193.39ms min=5.88ms max=9365.15ms count=3
+12-12 13:19:38.052   523   543 W ziparchive: Unable to open '/data/app/~~S9GGOIGOlQfcFwtpE-qA0w==/io.github.avsessisozx.telemet-EHboacESMuBqfCMsQVS6dw==/base.dm': No such file or directory
+12-12 13:19:38.052   523   543 I ActivityTaskManager: Displayed io.github.avsessisozx.telemet/.ui.MainActivity for user 0: +458ms
+12-12 13:19:38.070   834   875 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@1577b3d
+12-12 13:19:38.071   523  2252 W InputManager-JNI: Input channel object '81297de Splash Screen io.github.avsessisozx.telemet (client)' was disposed without first being removed with the input manager!
+12-12 13:19:38.074  1088  2420 D OneSearchSuggestProvider: Shut down the binder channel
+12-12 13:19:38.075  1088  6251 I IPCThreadState: oneway function results for code 2 on binder at 0x7677f76f7c80 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-12 13:19:38.075  1088  1145 I ImeTracker: com.google.android.apps.nexuslauncher:ab1042a6: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-12 13:19:38.076   523  1791 I ImeTracker: com.google.android.apps.nexuslauncher:ab1042a6: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 13:19:38.102  1749  5431 I PBSessionCacheImpl: Deleted sessionId[7693980429308117] from persistence.
+12-12 13:19:38.116  1749  2528 W SearchServiceCore: Abort, client detached.
+12-12 13:19:38.117   523  2252 I ImeTracker: io.github.avsessisozx.telemet:3b41e6ae: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-12 13:19:38.117   523  2252 I ImeTracker: io.github.avsessisozx.telemet:3b41e6ae: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-12 13:19:38.118  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-12 13:19:38.124  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-12 13:19:38.124  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=io.github.avsessisozx.telemet fieldId=0 fieldName=null extras=null}, false)
+12-12 13:19:38.124  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-12 13:19:38.125  1515  1515 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-12 13:19:38.132   972  7214 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-12 13:19:38.141   972  7214 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-12 13:19:38.141   972  7214 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-12 13:19:38.141   972  7214 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-12 13:19:38.780   972  7214 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-12 13:19:38.781   972  7214 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-12 13:19:38.781   972  7214 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-12 13:19:38.781   972  7214 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-12 13:19:38.813  5311  5311 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getTag() is "start_button"
+12-12 13:19:38.836  5311  5311 I ViewInteraction: Checking 'androidx.test.espresso.assertion.ViewAssertions$DoesNotExistViewAssertion@a3a64d4' assertion on view an instance of android.widget.TextView and view.getText() with or without transformation to match: is "Welcome to Telemet"
+12-12 13:19:39.150   972  7214 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=64
+12-12 13:19:39.151   972  7214 D android.hardware.gnss-service.ranchu: GnssHwListener:consume:87 sz=63
+12-12 13:19:39.151   972  7214 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:311
+12-12 13:19:39.151   972  7214 D android.hardware.gnss-service.ranchu: Gnss:onGnssLocationCb:321
+12-12 13:19:39.373  5311  5475 D EGL_emulation: app_time_stats: avg=164.89ms min=20.20ms max=593.06ms count=8
+12-12 13:19:39.538   834   834 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+12-12 13:19:39.553  5287  5305 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 13:19:39.553  5287  5305 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 13:19:39.553  5287  5305 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 13:19:39.553  5287  5305 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 13:19:39.553  5287  5305 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 13:19:39.553  5287  5305 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+12-12 13:19:39.553  5287  5305 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+12-12 13:19:39.553  5287  5305 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+12-12 13:19:39.553  5287  5305 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+12-12 13:19:39.553  5287  5305 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+12-12 13:19:39.721  1641  4492 W MediaProvider: isAppCloneUserPair for user 0: false
+12-12 13:19:39.726  5311  5360 I TestRunner: finished: t08_upgradeWithPermissionsSkipsWizard(io.github.avsessisozx.telemet.UiFlowTest)
